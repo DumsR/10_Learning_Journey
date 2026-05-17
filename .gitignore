@@ -3,3 +3,4 @@
     __pycache__/
     *.pyc 
     cred.json
+    AI_SDK_demo.json
